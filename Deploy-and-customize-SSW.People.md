@@ -20,6 +20,21 @@ First, you will need to fork the sample profiles repository: [https://github.com
 **Figure: Your fork has been created**
 
 ## 2. Fork people.ssw.com
+You will need to fork this repository: [https://github.com/SSWConsulting/people.ssw.com.au](https://github.com/SSWConsulting/people.ssw.com.au)
+
+1. Choose the GitHubAccount
+![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/codefork1.png?raw=true)
+**Figure: Choose the GitHub account where you want to fork--
+
+2.Fork is being created
+![Fork will then be created on your GitHub account](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/codefork2.png?raw=true)
+**Figure: Fork will then be created on your GitHub account**
+
+
+3. Update the site-config.js and change the value of 'profilesRepo' with the URL of your own fork (Step 1)
+![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/codefork3.png?raw=true)
+**Figure: SSW People using the Northwind profile repository**
+
 
 ## 3. Create your Azure Static WebApp
 1. Open your Azure account and search for Static Web Apps, click on it. 
@@ -141,14 +156,9 @@ To:
 A merge or a push on Master will trigger the GitHub Action. The Action should now **successfully** deploy your app on the Static Web App
 
 **At this point you should have a working copy of SSW People running on your static site**
-
-## 5. Change to Northwind profiles
-Update the site-config.js and change the value of 'profilesRepo' with the URL of your own fork (Step 1)
-
 ![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/cssOriginal.png?raw=true)
-**Figure: SSW People using the Northwind profile repository**
 
-## 6. Customization
+## 5. Customization
 - How to change Company name, logo
   - In site-config.js, you can change the company name, company website URL, Facebook and twitter account.
   - For the logo, replace /src/images/branding/Logo.svg
