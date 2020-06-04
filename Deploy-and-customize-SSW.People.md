@@ -156,7 +156,9 @@ To:
 A merge or a push on Master will trigger the GitHub Action. The Action should now **successfully** deploy your app on the Static Web App
 
 **At this point you should have a working copy of SSW People running on your static site**
+
 ![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/cssOriginal.png?raw=true)
+**Figure: SSW People using the Northwind profile repository**
 
 ## 5. Customization
 - How to change Company name, logo
@@ -202,5 +204,5 @@ b.	Authorization = token <GitHubToken>
 2.	Send the post request to GitHub
 
 
-If you need help to adapt SSW.People to your need (data source, design, new widgets for the profile page), contact SSW 
+**If you need help to adapt SSW.People to your need (data source, design, new widgets for the profile page), contact [SSW](https://ssw.com.au/ssw/)** 
 
