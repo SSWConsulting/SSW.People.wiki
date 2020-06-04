@@ -76,7 +76,73 @@ Minimum Defaults:
 - SOPHIE_TENANT = “None”
 - YOUTUBE_API_KEY = “None”
 
-## 5. Customize Profiles
+1. Go to Settings - Secrets then click on the 'New secrets'
+![Add new secret](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/githubaction2.png?raw=true)
+**Figure: Add new secret**
+
+2. Once you created all the secrets, you need to modify the YAML file created by Azure in the folder /.github/workflows
+![Find your workflow YAML file](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/githubaction3.png?raw=true)
+**Figure: Find your workflow YAML file**
+
+3. Change from:
+```yaml 
+  build_and_deploy_job:
+    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+    runs-on: ubuntu-latest
+    name: Build and Deploy Job
+    steps:
+    - uses: actions/checkout@v1
+    - name: Build And Deploy
+      id: builddeploy
+      uses: Azure/static-web-apps-deploy@v0.0.1-preview
+      with:
+        azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_BLUE_DESERT_09263D300 }}
+        repo_token: ${{ secrets.GITHUB_TOKEN }} # Used for Github integrations (i.e. PR comments)
+        action: 'upload'
+        ###### Repository/Build Configurations - These values can be configured to match you app requirements. ######
+        app_location: '/' # App source code path
+        app_artifact_location: 'public' # Built app content directory - optional
+        ###### End of Repository/Build Configurations ######
+```
+To:
+```yaml 
+  build_and_deploy_job:
+    if: github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+    runs-on: ubuntu-latest
+    name: Build and Deploy Job
+    steps:
+    - uses: actions/checkout@v1
+    - name: Build And Deploy
+      id: builddeploy
+      uses: Azure/static-web-apps-deploy@v0.0.1-preview
+      with:
+        azure_static_web_apps_api_token: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_BLUE_DESERT_09263D300 }}
+        repo_token: ${{ secrets.GITHUB_TOKEN }} # Used for Github integrations (i.e. PR comments)
+        action: 'upload'
+        app_build_command: 'apt install -y git && yarn devbuild'
+        ###### Repository/Build Configurations - These values can be configured to match you app requirements. ######
+        app_location: '/' # App source code path
+        app_artifact_location: 'public' # Built app content directory - optional
+        ###### End of Repository/Build Configurations ######
+    env:
+      GOOGLE_ANALYTICS: ${{ secrets.GOOGLE_ANALYTICS }}
+      RECAPTCHA_KEY: ${{ secrets.RECAPTCHA_KEY }}
+      SOPHIE_API_URL: ${{ secrets.SOPHIE_API_URL }}
+      SOPHIE_TENANT: ${{ secrets.SOPHIE_TENANT }}
+      SOPHIE_AUTHORIZATION: ${{ secrets.SOPHIE_AUTHORIZATION }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      VERSION_DEPLOYED: '1.0.0'
+      CHINA_BUILD: 'FALSE'
+      EVENTS_API: ${{ secrets.EVENTS_API }}
+      CONTACT_API: ${{ secrets.CONTACT_API }}
+```
+
+4. Commit your change, create a pull request if you did it on a different branch than master and merge it.
+A merge or a push on Master will trigger the GitHub Action. The Action should now **successfully** deploy your app on the Static Web App
+
+**At this point you should have a working copy of SSW People running on your static site**
+
+## 6. Customize Profiles
 See People wiki:
 - Create Profile: https://github.com/SSWConsulting/People/wiki/2.-Creating-your-profile  
 - Edit Profile: https://github.com/SSWConsulting/People/wiki/3.-Editing-your-profile 
