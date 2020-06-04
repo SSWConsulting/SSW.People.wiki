@@ -142,7 +142,7 @@ A merge or a push on Master will trigger the GitHub Action. The Action should no
 
 **At this point you should have a working copy of SSW People running on your static site**
 
-## 6. Customize Profiles
+## 5. Customize Profiles
 See People wiki:
 - Create Profile: https://github.com/SSWConsulting/People/wiki/2.-Creating-your-profile  
 - Edit Profile: https://github.com/SSWConsulting/People/wiki/3.-Editing-your-profile 
