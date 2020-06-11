@@ -1,5 +1,14 @@
 # Deploy and customize SSW.People
 
+### Examples:
+- **SSW People**:
+  - https://ssw.com.au/people
+  - Profiles repository: https://github.com/SSWConsulting/People
+  - Code repository: https://github.com/SSWConsulting/people.ssw.com.au
+- **Northwind**:
+  - https://www.northwind365.com/people
+  - Profiles repository: https://github.com/SSWConsulting/Northwind.People
+
 Requirements: 
 - A GitHub account 
 - An Azure account 
