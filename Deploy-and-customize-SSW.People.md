@@ -28,7 +28,7 @@ First, you will need to fork the sample profiles repository: [https://github.com
 ![Your fork has been created ](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/fork3.png?raw=true)
 **Figure: Your fork has been created**
 
-## 2. Fork people.ssw.com
+## 2. Fork people.ssw.com.au
 You will need to fork this repository: [https://github.com/SSWConsulting/people.ssw.com.au](https://github.com/SSWConsulting/people.ssw.com.au)
 
 1. Choose the GitHubAccount
