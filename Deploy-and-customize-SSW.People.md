@@ -213,6 +213,72 @@ b.	Authorization = token <GitHubToken>
 1.	Create the payload for the new profile
 2.	Send the post request to GitHub
 
+## 8. Trigger a build when modifying a profile (markdown)
+
+1. Create a new secret on your **Northwind.People** fork called `ACCESS_TOKEN`.  
+The value of this secret will be your GitHub username and Personal Access Token for example `username:access_token`.  
+This will be used to allow dispatch commands to be sent to your **people.ssw.com.au** fork. 
+
+2. Update the build and deployment workflow on your **people.ssw.com.au** fork.    
+Add the following code snippet to the on trigger of your existing build and deploy workflow. 
+```yaml
+  repository_dispatch:
+    types: [build_and_deploy]
+```
+
+Your on trigger will now look something like this.
+```yaml
+on:
+  repository_dispatch:
+    types: [build_and_deploy]
+  push:
+    branches:
+      - master
+  pull_request:
+    types: [opened, synchronize, reopened, closed]
+    branches:
+      - master
+```
+
+If there is a filter on the events that allow the build to run, you will need to add the following.
+```yaml
+github.event.action == 'build_and_deploy' ||
+```
+
+Here is an example of it with the Azure Static Web App build and deploy workflow.
+```yaml
+jobs:
+  build_and_deploy_job:
+    if: github.event.action == 'build_and_deploy' || github.event_name == 'push' || (github.event_name == 'pull_request' && github.event.action != 'closed')
+```
+
+3. Create the trigger workflow on the **Northwind.People** fork.    
+Create a new workflow with the following code, replacing `<USERNAME>` with your GitHub username.
+
+```yaml
+name: Trigger CI/CD when updating the repository 
+
+on:
+  push:
+    branches: [ master ]
+  pull_request:
+    branches: [ master ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Run a multi-line script
+      run: |
+          curl -X POST https://api.github.com/repos/<USERNAME>/people.ssw.com.au/dispatches \
+          -H 'Accept: application/vnd.github.everest-preview+json' \
+          -u ${{ secrets.ACCESS_TOKEN }} \
+          --data '{"event_type": "build_and_deploy", "client_payload": { "repository": "'"$GITHUB_REPOSITORY"'" }}'
+```
+
+4. Edit a file on the **Northwind.People** fork.  
+To test everything works, update a file on your **Northwind.People** fork.  
+Once the change has been pushed to your forks master branch, the workflow should run and generate a build on your **people.ssw.com.au** fork.
 
 **If you need help to adapt SSW.People to your need (data source, design, new widgets for the profile page), contact [SSW](https://ssw.com.au/ssw/)** 
 
