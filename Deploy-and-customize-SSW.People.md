@@ -91,14 +91,16 @@ First, you need to create the following secrets:
 
 ---
 Minimum Defaults:
-- CONTACT_API = FALSE
-- EVENTS_API = FALSE
-- GOOGLE_ANALYTICS = “None”
-- RECAPTCHA_KEY = FALSE
-- SOPHIE_API_URL = “https://raw.githubusercontent.com/SSWConsulting/Northwind.People/master/northwind.json”
-- SOPHIE_AUTHORIZATION = FALSE
-- SOPHIE_TENANT = “None”
-- YOUTUBE_API_KEY = “None”
+```properties
+CONTACT_API = FALSE
+EVENTS_API = FALSE
+GOOGLE_ANALYTICS = “None”
+RECAPTCHA_KEY = FALSE
+SOPHIE_API_URL = “https://raw.githubusercontent.com/SSWConsulting/Northwind.People/master/northwind.json”
+SOPHIE_AUTHORIZATION = FALSE
+SOPHIE_TENANT = “None”
+YOUTUBE_API_KEY = “None”
+```
 
 1. Go to Settings - Secrets then click on the 'New secrets'
 ![Add new secret](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/githubaction2.png?raw=true)
