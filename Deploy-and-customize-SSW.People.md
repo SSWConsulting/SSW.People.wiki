@@ -169,7 +169,6 @@ A merge or a push on Master will trigger the GitHub Action. The Action should no
 **At this point you should have a working copy of SSW People running on your static site**
 
 ![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/cssOriginal.png?raw=true)
-
 **Figure: SSW People using the Northwind profile repository**
 
 ## 5. Customization
@@ -195,7 +194,6 @@ Modify the file: /content/home/intro.md
 
 Here's an example of a rebranded SSW People 
 ![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/cssFinal.png?raw=true)
-
 **Figure: SSW People using the Northwind profile repository and styling**
 
 Example: https://www.northwind365.com/people 
