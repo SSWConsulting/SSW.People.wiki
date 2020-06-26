@@ -193,6 +193,11 @@ You can change the color by modify in src/styles.css, the following:
 - How to change the intro: 
 Modify the file: /content/home/intro.md
 
+Here's an example of a rebranded SSW People 
+![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/people.ssw.com.au/blob/master/_wiki/images/cssFinal.png?raw=true)
+
+**Figure: SSW People using the Northwind profile repository and styling**
+
 Example: https://www.northwind365.com/people 
 
 
