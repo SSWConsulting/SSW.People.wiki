@@ -3,7 +3,7 @@
 ### Examples:
 - **SSW People**:
   - https://ssw.com.au/people
-  - Profiles repository: https://github.com/SSWSSW.People.Profiles
+  - Profiles repository: https://github.com/SSWConsulting/SSW.People.Profiles
   - Code repository: https://github.com/SSWConsulting/SSW.People
 - **Northwind**:
   - https://www.northwind365.com/people
