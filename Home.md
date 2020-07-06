@@ -1,1 +1,1 @@
-Welcome to the people.ssw.com.au wiki!
+Welcome to the SSW.People wiki!
