@@ -33,7 +33,7 @@ You will need to fork this repository: [https://github.com/SSWConsulting/SSW.Peo
 
 1. Choose the GitHubAccount
 ![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/codefork1.png?raw=true)
-**Figure: Choose the GitHub account where you want to fork--
+**Figure: Choose the GitHub account where you want to fork**
 
 2. Fork is being created
 ![Fork will then be created on your GitHub account](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/codefork2.png?raw=true)
