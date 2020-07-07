@@ -17,65 +17,65 @@ Requirements:
 First, you will need to fork the sample profiles repository: [https://github.com/SSWConsulting/Northwind.People](https://github.com/SSWConsulting/Northwind.People)
 
 1. Click on the fork button
-![Click on the fork button](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/fork1.png?raw=true)
+![Click on the fork button](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/fork1.png?raw=true)
 **Figure: Click on the fork button**
 
 2. Choose your GitHub Account
-![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/fork2.png?raw=true)
+![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/fork2.png?raw=true)
 **Figure: Choose the GitHub account where you want to fork**
 
 3. Your fork is created
-![Your fork has been created ](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/fork3.png?raw=true)
+![Your fork has been created ](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/fork3.png?raw=true)
 **Figure: Your fork has been created**
 
 ## 2. Fork SSW.People
 You will need to fork this repository: [https://github.com/SSWConsulting/SSW.People](https://github.com/SSWConsulting/SSW.People)
 
 1. Choose the GitHubAccount
-![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/codefork1.png?raw=true)  
+![Choose the GitHub account where you want to fork](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/codefork1.png?raw=true)  
 **Figure: Choose the GitHub account where you want to fork**
 
 2. Fork is being created
-![Fork will then be created on your GitHub account](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/codefork2.png?raw=true)  
+![Fork will then be created on your GitHub account](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/codefork2.png?raw=true)  
 **Figure: Fork will then be created on your GitHub account**
 
 
 3. Update the site-config.js and change the value of 'profilesRepo' with the URL of your own fork (Step 1)
-![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/codefork3.png?raw=true)
+![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/codefork3.png?raw=true)
 **Figure: SSW People using the Northwind profile repository**
 
 
 ## 3. Create your Azure Static WebApp
 1. Open your Azure account and search for Static Web Apps, click on it. 
-![Search for Static Web Apps](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal1.png?raw=true)  
+![Search for Static Web Apps](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal1.png?raw=true)  
 **Figure: Search for Static Web Apps**
 
 2. Click on the Add button
-![ Click on Add](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal2.png?raw=true)  
+![ Click on Add](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal2.png?raw=true)  
 **Figure:  Click on Add**
 
 3. Choose your Resource Group and choose a name and a region for your Web App then click Sign in with GitHub
-![Choose where to deploy your app](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal3.png?raw=true)  
+![Choose where to deploy your app](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal3.png?raw=true)  
 **Figure: Choose where to deploy your app**
 
-4. Once signed in, you will need to choose your account, the repo and the branch you need to use (Master is recommended) then click on ‘Next: Build’ 
-![Select your GitHub repo](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal4.png?raw=true)  
+4. Once signed in, you will need to choose your account, the repo and the branch you need to use (Main is recommended) then click on ‘Next: Build’ 
+![Select your GitHub repo](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal4.png?raw=true)  
 **Figure: Select your GitHub repo**
 
 5. Delete the Api location, and set ’App artifact location’ to ’public’  then click ’Click Review + create’ 
-![Setup the build variables](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal5.png?raw=true)  
+![Setup the build variables](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal5.png?raw=true)  
 **Figure: Setup the build variables**
 
 6. Review then ‘Click Create’
-![Review the details](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal6.png?raw=true)  
+![Review the details](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal6.png?raw=true)  
 **Figure: Review the details**
 
 7. Your Static Web App has been created
-![Overview of your app](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/azure-portal7.png?raw=true)  
+![Overview of your app](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal7.png?raw=true)  
 **Figure: Overview of your app**
 
 8. Open your GitHub repo and go to action, you can see that a workflow was created and failed (don’t worry, we will fix it)
-![New workflow created](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/githubaction1.png?raw=true)  
+![New workflow created](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/githubaction1.png?raw=true)  
 **Figure: New workflow created**
 
 ## 4. Configure the Github Action generated by Azure Static WebApp
@@ -96,18 +96,18 @@ CONTACT_API = FALSE
 EVENTS_API = FALSE
 GOOGLE_ANALYTICS = “None”
 RECAPTCHA_KEY = FALSE
-SOPHIE_API_URL = “https://raw.githubusercontent.com/SSWConsulting/Northwind.People/master/northwind.json”
+SOPHIE_API_URL = “https://raw.githubusercontent.com/SSWConsulting/Northwind.People/main/northwind.json”
 SOPHIE_AUTHORIZATION = FALSE
 SOPHIE_TENANT = “None”
 YOUTUBE_API_KEY = “None”
 ```
 
 1. Go to Settings - Secrets then click on the 'New secrets'
-![Add new secret](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/githubaction2.png?raw=true)
+![Add new secret](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/githubaction2.png?raw=true)
 **Figure: Add new secret**
 
 2. Once you created all the secrets, you need to modify the YAML file created by Azure in the folder /.github/workflows
-![Find your workflow YAML file](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/githubaction3.png?raw=true)
+![Find your workflow YAML file](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/githubaction3.png?raw=true)
 **Figure: Find your workflow YAML file**
 
 3. Change from:
@@ -163,12 +163,12 @@ To:
       CONTACT_API: ${{ secrets.CONTACT_API }}
 ```
 
-4. Commit your change, create a pull request if you did it on a different branch than master and merge it.
-A merge or a push on Master will trigger the GitHub Action. The Action should now **successfully** deploy your app on the Static Web App
+4. Commit your change, create a pull request if you did it on a different branch than main and merge it.
+A merge or a push on Main will trigger the GitHub Action. The Action should now **successfully** deploy your app on the Static Web App
 
 **At this point you should have a working copy of SSW People running on your static site**
 
-![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/cssOriginal.png?raw=true)
+![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/cssOriginal.png?raw=true)
 **Figure: SSW People using the Northwind profile repository**
 
 ## 5. Customization
@@ -193,7 +193,7 @@ You can change the color by modify in src/styles.css, the following:
 Modify the file: /content/home/intro.md
 
 Here's an example of a rebranded SSW People 
-![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/cssFinal.png?raw=true)
+![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/cssFinal.png?raw=true)
 **Figure: SSW People using the Northwind profile repository and styling**
 
 Example: https://www.northwind365.com/people 
@@ -206,7 +206,7 @@ See People wiki:
 
 ## 7. Add new profiles using GitHub Action (Optional)
  
-![Postman configuration for GitHub Dispatch trigger](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/postman1.png?raw=true)
+![Postman configuration for GitHub Dispatch trigger](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/postman1.png?raw=true)
 **Figure: Postman configuration for GitHub Dispatch trigger**
 1. Set the `POST URL` https://api.github.com/repos/_Your_GITHUB_ACCOUNT_/Northwind.People/dispatches
 2. Add the additional headers
@@ -215,7 +215,7 @@ Accept = application/vnd.github.everest-preview+json
 Authorization = token <GitHubToken>
 ```
 3. Ensure the original `Accept` header is disabled.
-![JSON payload required for the automated profile generation](https://github.com/SSWConsulting/SSW.People/blob/master/_wiki/images/postman2.png?raw=true)
+![JSON payload required for the automated profile generation](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/postman2.png?raw=true)
 **Figure: JSON payload required for the automated profile generation**
 1. Create the payload for the new profile
 2. Send the post request to GitHub
@@ -240,11 +240,11 @@ on:
     types: [build_and_deploy]
   push:
     branches:
-      - master
+      - main
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches:
-      - master
+      - main
 ```
 
 If there is a filter on the events that allow the build to run, you will need to add the following.
@@ -267,9 +267,9 @@ name: Trigger CI/CD when updating the repository
 
 on:
   push:
-    branches: [ master ]
+    branches: [ main ]
   pull_request:
-    branches: [ master ]
+    branches: [ main ]
 
 jobs:
   build:
@@ -285,7 +285,7 @@ jobs:
 
 4. Edit a file on the **Northwind.People** fork.  
 To test everything works, update a file on your **Northwind.People** fork.  
-Once the change has been pushed to your forks master branch, the workflow should run and generate a build on your **SSW.People** fork.
+Once the change has been pushed to your forks main branch, the workflow should run and generate a build on your **SSW.People** fork.
 
 **If you need help to adapt SSW.People to your need (data source, design, new widgets for the profile page), contact [SSW](https://ssw.com.au/ssw/)** 
 
