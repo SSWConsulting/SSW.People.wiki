@@ -1,4 +1,4 @@
-# Deploy and customize SSW.People
+# Customizing, Re-branding and Deploying SSW.People
 
 ### Examples:
 - **SSW People**:
