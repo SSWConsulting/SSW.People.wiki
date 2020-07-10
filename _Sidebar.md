@@ -1,6 +1,6 @@
 ### Index
 
-**1. [Deploy-and-customize-SSW.People](Deploy-and-customize-SSW.People)**
+**1. [Customizing, Re-branding and Deploying SSW.People](Customizing,-Re-branding-and-Deploying-SSW.People)**
 * [1. Fork Northwind.People](Deploy-and-customize-SSW.People#1-fork-northwindpeople)
 * [2. Fork SSW.People](Deploy-and-customize-SSW.People#2-fork-sswpeople)
 * [3. Create your Azure Static WebApp](Deploy-and-customize-SSW.People#3-create-your-azure-static-webapp)
