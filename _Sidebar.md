@@ -9,5 +9,5 @@
 * **[2. Re-Branding](2.-Re-branding)**
 * **[3. Creating and editing profiles manually](3.-Creating-and-editing-profiles-manually)**
 * **[4. Extras](4.-Extras)**
-  * [1. Add new profiles automatically using GitHub Action (Optional)](4.-Extras#1-add-new-profiles-using-github-action-optional)
+  * [1. Add new profiles automatically using GitHub Action](4.-Extras#1-add-new-profiles-using-github-action)
   * [2. Trigger a build when modifying a profile (markdown)](4.-Extras#2-trigger-a-build-when-modifying-a-profile-markdown)
