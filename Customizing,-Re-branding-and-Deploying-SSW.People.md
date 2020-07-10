@@ -171,7 +171,9 @@ A merge or a push on Main will trigger the GitHub Action. The Action should now 
 **At this point you should have a working copy of SSW People running on your static site**
 
 ![SSW People using the Northwind profile repository](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/cssOriginal.png?raw=true)
-**Figure: SSW People using the Northwind profile repository**
+**Figure: Congratulations! SSW.People is now deployed using the Northwind profile repository**
+
+
 
 ## 2. Re-branding
 - How to change Company name, logo
