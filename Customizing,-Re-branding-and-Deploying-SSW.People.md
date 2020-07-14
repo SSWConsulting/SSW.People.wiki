@@ -73,7 +73,7 @@ You will need to fork this repository: [https://github.com/SSWConsulting/SSW.Peo
 **Figure: Review the details**
 
 7. Your Static Web App has been created
-![Overview of your app](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal7.png?raw=true)  
+![Overview of your app](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal8.png?raw=true)  
 **Figure: Overview of your app**
 
 8. Open your GitHub repo and go to action, you can see that a workflow was created and failed (don’t worry, we will fix it)
