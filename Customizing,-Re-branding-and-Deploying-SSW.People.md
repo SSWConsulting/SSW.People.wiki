@@ -65,11 +65,11 @@ You will need to fork this repository: [https://github.com/SSWConsulting/SSW.Peo
 **Figure: Select your GitHub repo**
 
 5. Delete the Api location, and set ’App artifact location’ to ’public’  then click ’Click Review + create’ 
-![Setup the build variables](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal5.png?raw=true)  
+![Setup the build variables](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal6.png?raw=true)  
 **Figure: Setup the build variables**
 
-6. Review then ‘Click Create’
-![Review the details](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal6.png?raw=true)  
+6. Review then ‘Click Create’  
+![Review the details](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/azure-portal7.png?raw=true)  
 **Figure: Review the details**
 
 7. Your Static Web App has been created
