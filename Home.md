@@ -1,4 +1,4 @@
-**Welcome to the SSW.People wiki!**
+## Welcome to the SSW.People wiki!
 
 This is the developer information (for customizing, re-branding and deploying) --> Look right
 
