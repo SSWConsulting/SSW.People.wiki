@@ -10,6 +10,9 @@ We've found the best hosting for a static site such as SSW People is Microsoft A
 
 **Note:** User instructions are over at  https://github.com/SSWConsulting/SSW.People.Profiles/wiki
 
+
+[Next Step: Customizing, Re-branding and Deploying SSW.People >](https://github.com/SSWConsulting/SSW.People/wiki/Customizing,-Re-branding-and-Deploying-SSW.People)
+
 ---
 
 <img align="left" width="32" height="22" src="https://github.com/SSWConsulting/SSW.People/raw/main/_wiki/images/youtube_social_icon_red.png">
