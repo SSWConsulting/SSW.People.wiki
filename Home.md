@@ -1,3 +1,5 @@
+<img src="https://github.com/SSWConsulting/SSW.People/raw/main/_wiki/images/ssw-banner.png">
+
 ## Welcome to the SSW.People wiki!
 
 This is the developer information (for customizing, re-branding and deploying) --> Look right
