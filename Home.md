@@ -4,7 +4,6 @@
 
 For more information on why we created SSW.People, see [Adam’s blog post about the SSW.People project](https://adamcogan.com/2020/02/10/introducing-ssw-people/)  
 You can watch a video on why we chose GitHub as the backend for SSW.People [here](https://youtu.be/_8SfM-sO9sk)
-[![](http://img.youtube.com/vi/_8SfM-sO9sk/0.jpg)](http://www.youtube.com/watch?v=_8SfM-sO9sk "")
 
 This is the developer information (for customizing, re-branding and deploying) --> Look right
 
