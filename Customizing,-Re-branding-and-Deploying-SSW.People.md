@@ -104,9 +104,9 @@ CONTACT_API = FALSE
 DATA_API_URL = “https://raw.githubusercontent.com/SSWConsulting/Northwind.People.Profiles/main/northwind.json”
 DATA_API_AUTHORIZATION = FALSE
 EVENTS_API = FALSE
-GOOGLE_ANALYTICS = “None”
+GOOGLE_ANALYTICS = FALSE
 RECAPTCHA_KEY = FALSE
-YOUTUBE_API_KEY = “None”
+YOUTUBE_API_KEY = FALSE
 ```
 
 1. Go to Settings - Secrets then click on the 'New secrets'
