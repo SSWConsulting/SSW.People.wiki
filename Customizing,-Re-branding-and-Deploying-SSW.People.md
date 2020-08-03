@@ -168,6 +168,13 @@ To:
       VERSION_DEPLOYED: '1.0.0'
       CHINA_BUILD: 'FALSE'
       REWRITES_JSON_URL: 'FALSE'
+      CRM_APP_ID: ''
+      CRM_TENANT: ''
+      CRM_TENANT_ID: ''
+      CRM_APP_SECRET: ''
+      CRM_SCOPE: ''
+      CRM_VIEW_CURRENT: ''
+      CRM_VIEW_PAST: ''
 ```
 
 4. Commit your change, create a pull request if you did it on a different branch than main and merge it.
