@@ -91,13 +91,13 @@ First, you need to create the following secrets:
 - YOUTUBE_API_KEY: YouTube API key needed to get the Youtube playlist, set it to FALSE if you don't have one  
 
 If you are using Microsoft CRM, you can create the following secrets, you will have to update the GitHub action file accordingly:
-- CRM_APP_ID: the CRM application ID
-- CRM_TENANT: e.g northwind.crm.dynamics.com
-- CRM_TENANT_ID: the tenant ID
-- CRM_APP_SECRET: The CRM application secret
-- CRM_SCOPE: e.g https://northwind.crm.dynamics.com/.default
-- CRM_VIEW_CURRENT: View ID of current employees
-- CRM_VIEW_PAST: View ID of past employees
+- CRM_APP_ID: The CRM Application ID
+- CRM_TENANT: The CRM Tennant URL (e.g northwind.crm.dynamics.com)
+- CRM_TENANT_ID: The Tenant ID
+- CRM_APP_SECRET: The CRM Application secret
+- CRM_SCOPE: The CRM Scope URL (e.g https://northwind.crm.dynamics.com/.default)
+- CRM_VIEW_CURRENT: CRM View ID of current employees
+- CRM_VIEW_PAST: CRM View ID of past employees
 
 ---
 Minimum Defaults:
