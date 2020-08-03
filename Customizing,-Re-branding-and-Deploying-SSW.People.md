@@ -86,7 +86,7 @@ First, you need to create the following secrets:
 - DATA_API_URL: URL of the API used to get Data for the profiles. You can use any data source you want as long as the JSON structure is the same or use the Northwind.json file that you can find on the Northwind.People.Profiles repo, set to FALSE if you prefer to use Microsoft CRM as data source 
 - DATA_API_AUTHORIZATION: Authorization token if needed, set to FALSE if not required
 - EVENTS_API: URL of the API used by the events widget, set it to FALSE if you don’t have one
-- GOOGLE_ANALYTICS: Google Analytics tracking ID (eg. UA-000000-2), set it to FALSE if you don't have one
+- GOOGLE_ANALYTICS: Google Analytics Tracking ID (eg. UA-000000-2), set it to FALSE if you don't have one
 - RECAPTCHA_KEY: Key for the Recaptcha used in the contact form, set it to FALSE if you don't have one
 - YOUTUBE_API_KEY: YouTube API key needed to get the Youtube playlist, set it to FALSE if you don't have one  
 
