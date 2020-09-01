@@ -11,7 +11,7 @@ We've found the best hosting for a static site such as SSW People is Microsoft A
 ![Azure Static Web App](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/AzureStaticWebAppDiagram.png?raw=true)  
 **Figure: Azure Static Web App Flow**
 
-<img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People/main/_docs/images/SSW.People-Architecture-Diagram.png" width="80%" alt="SSW.People Architecture Diagram">
+<img src="https://raw.githubusercontent.com/SSWConsulting/SSW.People/main/_docs/images/SSW.People-Architecture-Diagram.png" width="90%" alt="SSW.People Architecture Diagram">
 
 **Figure: SSW.People Architecture Diagram**
 
