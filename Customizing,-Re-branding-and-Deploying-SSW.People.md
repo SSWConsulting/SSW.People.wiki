@@ -7,7 +7,7 @@
   - Code repository: https://github.com/SSWConsulting/SSW.People
 - **Northwind**:
   - https://www.northwind365.com/people
-  - Profiles repository: https://github.com/SSWConsulting/Northwind.People
+  - Profiles repository: https://github.com/SSWConsulting/Northwind.People.Profiles
 
 Requirements: 
 - A GitHub account 
@@ -15,8 +15,8 @@ Requirements:
 
 ## 1. Deploying
 
-### 1. Fork Northwind.People
-First, you will need to fork the sample profiles repository: [https://github.com/SSWConsulting/Northwind.People](https://github.com/SSWConsulting/Northwind.People)
+### 1. Fork Northwind.People.Profiles
+First, you will need to fork the sample profiles repository: [https://github.com/SSWConsulting/Northwind.People.Profiles](https://github.com/SSWConsulting/Northwind.People)
 
 1. Click on the fork button
 ![Click on the fork button](https://github.com/SSWConsulting/SSW.People/blob/main/_wiki/images/fork1.png?raw=true)
