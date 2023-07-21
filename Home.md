@@ -3,7 +3,7 @@
 ## Welcome to the SSW.People wiki!
 
 For information on why we created [SSW.People](https://www.ssw.com.au/people), read [Adam’s blog post](https://adamcogan.com/2020/02/10/introducing-ssw-people/) about this project.
-You can also [watch the video on why we chose GitHub as the backend for SSW.People](https://youtu.be/_8SfM-sO9sk).
+You can also [watch the video on why we chose GitHub as the backend](https://youtu.be/_8SfM-sO9sk) for SSW.People.
 
 This is the developer information (for customizing, re-branding and deploying) --> Look right
 
