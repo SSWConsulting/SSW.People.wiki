@@ -15,6 +15,25 @@ We've found the best hosting for a static site such as SSW People is Microsoft A
 
 **Figure: SSW.People Architecture Diagram**
 
+## Tech Stack
+- Back end - GitHub (WebAPI- the profile info will be public) + CRM (WebAPI - the skills will be internal)
+- Front end – Gatsby (generates static pages + can call APIs)
+
+## Current Functionality
+- 💰 Commercial - gives credit to SSW (can pay to remove via GitHub sponsors)
+- Improve Maintenance (less work on photos - currently 3 different images for each employee)
+- Widgets
+  - Main widget - The profile text
+  - Picture widget - The fun images
+  - Audio widget 🔊
+  - Main widget - The badges 🏆
+  - The YouTube playlist (via Social)
+  - The GitHub contributions (via Social)
+  - Social widget - on the left
+  - Main widget - The upcoming talks 📢
+
+---
+
 **Note:** User instructions are over at  https://github.com/SSWConsulting/SSW.People.Profiles/wiki
 
 
