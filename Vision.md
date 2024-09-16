@@ -1,1 +1,0 @@
-Open Source - Encourage developers around the world to use https://github.com/SSWConsulting/SSW.People/
